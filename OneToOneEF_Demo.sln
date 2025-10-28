@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OneToOneEF_Demo", "OneToOneEF_Demo\OneToOneEF_Demo.csproj", "{1897EBB8-E1D8-479F-83A8-42ED8214F65A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1897EBB8-E1D8-479F-83A8-42ED8214F65A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1897EBB8-E1D8-479F-83A8-42ED8214F65A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1897EBB8-E1D8-479F-83A8-42ED8214F65A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1897EBB8-E1D8-479F-83A8-42ED8214F65A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6DCB277A-C6BB-4A92-878A-391FECD3FB2C}
+	EndGlobalSection
+EndGlobal
